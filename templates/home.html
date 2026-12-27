@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>fwi prediction</h1>
+
+    <form action="{{ url_for('predict_datapoint')}}" method="post">
+
+        <input type="text" name="Temperature" required="required" />
+        <input type="text" name="RH" required="required" />
+        <input type="text" name="Ws" required="required" />
+
+        <input type="text" name="Rain" required="required" />
+
+        <input type="text" name="FFMC" required="required" />
+
+        <input type="text" name="DMC" required="required" />
+
+        <input type="text" name="ISI" required="required" />
+
+        <input type="text" name="Classes" required="required" />
+
+        <input type="text" name="Region" required="required" />
+
+        <!-- <input type="text" name="RH" required="required" /> -->
+
+        <button type="submit">Predict</button>
+    </form>
+
+    <h2>
+        fwi prediction is {{results}}
+    </h2>
+</body>
+
+</html>
